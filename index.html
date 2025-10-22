@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card - Emmanuel Abel</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="navigation.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <h1 class="nav-logo">Emmanuel Abel</h1>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+    <main class="container">
+        <article data-testid="test-profile-card" class="profile-card">
+            <!-- Header Section -->
+            <header class="card-header">
+                <h2 data-testid="test-user-name" class="user-name" aria-label="User Name: Emmanuel Abel">Emmanuel Abel</h2>
+                <p class="user-title">Frontend Developer</p>
+            </header>
+            
+            <!-- Avatar Section -->
+            <figure class="user-avatar-wrapper">
+                <img 
+                    data-testid="test-user-avatar" 
+                    id="avatar-img" 
+                    src="TJ1.png" 
+                    alt="Profile photo of Emmanuel Abel"
+                    class="user-avatar-img">
+                <figcaption class="avatar-caption">My Profile Photo</figcaption>
+            </figure>
+            
+            <!-- Optional file upload input for dynamic avatar change -->
+            <div class="upload-section">
+                <label for="avatar-upload" class="upload-label">
+                    <span>📷 Change Photo</span>
+                </label>
+                <input type="file" id="avatar-upload" accept="image/*" aria-label="Upload new profile photo" class="upload-input">
+            </div>
+            
+            <!-- Bio Section -->
+            <section class="bio-section">
+                <h3 class="section-title">About Me</h3>
+                <p data-testid="test-user-bio" class="user-bio">
+                    Enthusiastic and detail-oriented Frontend Developer with a background in Computer Engineering and hands-on experience building responsive, user-friendly web applications. Proficient in React.js, TypeScript, JavaScript, HTML, and CSS, with a growing portfolio of projects. Passionate about creating efficient and visually appealing interfaces, while continuously learning modern frameworks and tools.
+                </p>
+            </section>
+            
+            <!-- Time Display -->
+            <div class="time-display">
+                <span class="time-label">🕐 Current Time (ms):</span>
+                <span data-testid="test-user-time" class="user-time">Loading...</span>
+            </div>
+            
+            <!-- Social Links -->
+            <nav data-testid="test-user-social-links" class="social-links">
+                <h3 class="section-title">Connect With Me</h3>
+                <ul>
+                    <li>
+                        <a href="https://x.com/EmTAbel" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-twitter" class="social-link twitter">
+                            <span class="icon">🐦</span> Twitter
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://linkedin.com/in/emmanuel-tjabel" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-linkedin" class="social-link linkedin">
+                            <span class="icon">💼</span> LinkedIn
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://github.com/TJ-Abel" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-github" class="social-link github">
+                            <span class="icon">💻</span> GitHub
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+            
+            <!-- Hobbies and Dislikes Container -->
+            <div class="lists-container">
+                <section data-testid="test-user-hobbies" class="user-hobbies">
+                    <h3 class="section-title">✨ Hobbies</h3>
+                    <ul>
+                        <li>🚗 Driving</li>
+                        <li>💻 Coding</li>
+                        <li>🎬 Watching Movies</li>
+                    </ul>
+                </section>
+                
+                <section data-testid="test-user-dislikes" class="user-dislikes">
+                    <h3 class="section-title">⚠️ Dislikes</h3>
+                    <ul>
+                        <li>🔇 Noise and Disorderliness</li>
+                        <li>⏱️ Impatience</li>
+                        <li>🤯 Overly complicated frameworks</li>
+                    </ul>
+                </section>
+            </div>
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2025 Emmanuel Abel. All rights reserved.</p>
+        <p>
+            <a href="index.html">Home</a> | 
+            <a href="about.html">About</a> | 
+            <a href="contact.html">Contact</a>
+        </p>
+    </footer>
+
+    <script src="nav.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

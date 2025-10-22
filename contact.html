@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Emmanuel Abel</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <h1 class="nav-logo">Emmanuel Abel</h1>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="contact-container">
+        <article class="contact-card">
+            <header class="contact-header">
+                <h2>📧 Get In Touch</h2>
+                <p>Have a question or want to work together? I'd love to hear from you!</p>
+            </header>
+
+            <!-- Success Message (hidden by default) -->
+            <div data-testid="test-contact-success" class="success-message" role="alert" aria-live="polite" style="display: none;">
+                <span class="success-icon">✅</span>
+                <p>Thank you for your message! I'll get back to you soon.</p>
+            </div>
+
+            <!-- Contact Form -->
+            <form id="contact-form" class="contact-form" novalidate>
+                <!-- Full Name Field -->
+                <div class="form-group">
+                    <label for="contact-name" class="form-label">
+                        Full Name <span class="required">*</span>
+                    </label>
+                    <input 
+                        type="text" 
+                        id="contact-name" 
+                        name="name"
+                        data-testid="test-contact-name"
+                        class="form-input"
+                        aria-required="true"
+                        aria-describedby="error-name"
+                        placeholder="John Doe"
+                    >
+                    <span 
+                        data-testid="test-contact-error-name" 
+                        id="error-name"
+                        class="error-message" 
+                        role="alert"
+                        aria-live="assertive"
+                    ></span>
+                </div>
+
+                <!-- Email Field -->
+                <div class="form-group">
+                    <label for="contact-email" class="form-label">
+                        Email Address <span class="required">*</span>
+                    </label>
+                    <input 
+                        type="email" 
+                        id="contact-email" 
+                        name="email"
+                        data-testid="test-contact-email"
+                        class="form-input"
+                        aria-required="true"
+                        aria-describedby="error-email"
+                        placeholder="john@example.com"
+                    >
+                    <span 
+                        data-testid="test-contact-error-email" 
+                        id="error-email"
+                        class="error-message" 
+                        role="alert"
+                        aria-live="assertive"
+                    ></span>
+                </div>
+
+                <!-- Subject Field -->
+                <div class="form-group">
+                    <label for="contact-subject" class="form-label">
+                        Subject <span class="required">*</span>
+                    </label>
+                    <input 
+                        type="text" 
+                        id="contact-subject" 
+                        name="subject"
+                        data-testid="test-contact-subject"
+                        class="form-input"
+                        aria-required="true"
+                        aria-describedby="error-subject"
+                        placeholder="Project Inquiry"
+                    >
+                    <span 
+                        data-testid="test-contact-error-subject" 
+                        id="error-subject"
+                        class="error-message" 
+                        role="alert"
+                        aria-live="assertive"
+                    ></span>
+                </div>
+
+                <!-- Message Field -->
+                <div class="form-group">
+                    <label for="contact-message" class="form-label">
+                        Message <span class="required">*</span>
+                    </label>
+                    <textarea 
+                        id="contact-message" 
+                        name="message"
+                        data-testid="test-contact-message"
+                        class="form-textarea"
+                        rows="6"
+                        aria-required="true"
+                        aria-describedby="error-message message-hint"
+                        placeholder="Tell me about your project or question..."
+                    ></textarea>
+                    <span id="message-hint" class="form-hint">Minimum 10 characters</span>
+                    <span 
+                        data-testid="test-contact-error-message" 
+                        id="error-message"
+                        class="error-message" 
+                        role="alert"
+                        aria-live="assertive"
+                    ></span>
+                </div>
+
+                <!-- Submit Button -->
+                <button 
+                    type="submit" 
+                    data-testid="test-contact-submit"
+                    class="submit-button"
+                >
+                    <span class="button-text">Send Message</span>
+                    <span class="button-icon">📨</span>
+                </button>
+            </form>
+
+            <!-- Contact Info Section -->
+            <section class="contact-info">
+                <h3>Other Ways to Reach Me</h3>
+                <div class="contact-methods">
+                    <div class="contact-method">
+                        <span class="method-icon">📧</span>
+                        <span class="method-text">Email: tjabelworks@gmail.com</span>
+                    </div>
+                    <div class="contact-method">
+                        <span class="method-icon">💼</span>
+                        <a href="https://linkedin.com/in/emmanuel-tjabel" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
+                    </div>
+                    <div class="contact-method">
+                        <span class="method-icon">💻</span>
+                        <a href="https://github.com/TJ-Abel" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
+                    </div>
+                </div>
+            </section>
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2025 Emmanuel Abel. All rights reserved.</p>
+    </footer>
+
+    <script src="nav.js"></script>
+    <script src="contact.js"></script>
+</body>
+</html>
